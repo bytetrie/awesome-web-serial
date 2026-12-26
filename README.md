@@ -52,6 +52,7 @@ Awesome resources for serial communication using the browser. Includes these ver
 - [SerialSpan](https://github.com/eleree/SerialSpan) - Self-hosted browser tool for sharing a Web Serial device with remote collaborators; the host approves access and server relay is available when direct WebRTC is not.
 - [Pico File Manager](https://github.com/cyrils/pico-file-manager) - Browser-based file manager for Raspberry Pi Pico boards running MicroPython, with file editing and live serial output over Web Serial.
 - [lrf-uart-protocol-decoder](https://github.com/ErdiTech/lrf-uart-protocol-decoder) - Web Serial and Python decoder for laser rangefinder and single-point LiDAR UART frames, with checksum checks and a [live demo](https://erditech.github.io/lrf-uart-protocol-decoder/) that connects to the module from the browser.
+- [itwalks](https://github.com/abdumutalipabay0/itwalks) - Printable robot dog with twelve hobby servos whose [page](https://abdumutalipabay0.github.io/itwalks/) flashes the ESP32 over Web Serial, no Arduino IDE needed.
 
 ## Compatible Devices
 
