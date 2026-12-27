@@ -53,6 +53,8 @@ Awesome resources for serial communication using the browser. Includes these ver
 - [Pico File Manager](https://github.com/cyrils/pico-file-manager) - Browser-based file manager for Raspberry Pi Pico boards running MicroPython, with file editing and live serial output over Web Serial.
 - [lrf-uart-protocol-decoder](https://github.com/ErdiTech/lrf-uart-protocol-decoder) - Web Serial and Python decoder for laser rangefinder and single-point LiDAR UART frames, with checksum checks and a [live demo](https://erditech.github.io/lrf-uart-protocol-decoder/) that connects to the module from the browser.
 
+- [OpenSCQ30 Web](https://github.com/shunichi19990314-oss/openscq30-web) - Configure Soundcore P30i earbuds from the browser; Bluetooth Classic RFCOMM over Web Serial, with a [live demo](https://shunichi19990314-oss.github.io/openscq30-web/). No install or backend.
+
 ## Compatible Devices
 
 - [BBC micro:bit](https://microbit.org/) - Educational microcontroller with tonnes of peripherals and lots of kid-friendly programming tools and projects, many based in the browser.
