@@ -54,6 +54,7 @@ Awesome resources for serial communication using the browser. Includes these ver
 - [lrf-uart-protocol-decoder](https://github.com/ErdiTech/lrf-uart-protocol-decoder) - Web Serial and Python decoder for laser rangefinder and single-point LiDAR UART frames, with checksum checks and a [live demo](https://erditech.github.io/lrf-uart-protocol-decoder/) that connects to the module from the browser.
 
 - [OpenSCQ30 Web](https://github.com/shunichi19990314-oss/openscq30-web) - Configure Soundcore P30i earbuds from the browser; Bluetooth Classic RFCOMM over Web Serial, with a [live demo](https://shunichi19990314-oss.github.io/openscq30-web/). No install or backend.
+- [ControllerTest](https://controllertest.com/tools/) - Free browser gamepad tester using the Gamepad API, with a WebHID device viewer for raw input reports.
 
 ## Compatible Devices
 
